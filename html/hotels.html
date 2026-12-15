@@ -3,9 +3,291 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Alojamientos festival</title>
+        <link rel="stylesheet" href="./css/estils_globals.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
-    <h1>
+<header class="text-center">
+    <h1>Alojamientos festival</h1>
+    <p>Encuentra el alojamiento perfecto para disfrutar del festival</p>
+</header>
+    <!-- CARRUSEL -->
+<div id="carouselHoteles" class="carousel slide w-50 mx-auto my-4" data-bs-ride="carousel">
+    <!-- Indicadores -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselHoteles"
+            data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Hotel 1"></button>
+
+        <button type="button" data-bs-target="#carouselHoteles"
+            data-bs-slide-to="1" aria-label="Hotel 2"></button>
+
+        <button type="button" data-bs-target="#carouselHoteles"
+            data-bs-slide-to="2" aria-label="Hotel 3"></button>
+
+        <button type="button" data-bs-target="#carouselHoteles"
+            data-bs-slide-to="3" aria-label="Hotel 4"></button>
+
+        <button type="button" data-bs-target="#carouselHoteles"
+            data-bs-slide-to="4" aria-label="Hotel 5"></button>
+    </div>
+
+    <!-- Imágenes -->
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="../img/hotel1.jpg"
+                class="d-block w-100" alt="Hotel Hesperia Fira">
+        </div>
+
+        <div class="carousel-item">
+            <img src="../img/hotel2.jpg"
+                class="d-block w-100" alt="Hotel Hampton By Hilton">
+        </div>
+
+        <div class="carousel-item">
+            <img src="../img/hotel3.jpg"
+                class="d-block w-100" alt="Aparthotel Aura Park">
+        </div>
+
+        <div class="carousel-item">
+            <img src="../img/hotel4.jpg"
+                class="d-block w-100" alt="Hotel Alexandre Fira Congress">
+        </div>
+
+        <div class="carousel-item">
+            <img src="../img/eurohotel.jpg"
+                class="d-block w-100" alt="Eurohotel Barcelona Granvia Fira">
+        </div>
+
+    </div>
+
+    <!-- Botón anterior -->
+    <button class="carousel-control-prev" type="button"
+        data-bs-target="#carouselHoteles" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"
+            aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+
+    <!-- Botón siguiente -->
+    <button class="carousel-control-next" type="button"
+        data-bs-target="#carouselHoteles" data-bs-slide="next">
+        <span class="carousel-control-next-icon"
+            aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+    </button>
+
+</div>
+         <main class="container mb-5">
+            <div class="row">
+            <aside class="col-md-3">
+
+                <h3>Filtros</h3>
+                <div class="mb-4">
+
+                    <h5>Precio por noche</h5>
+
+                    <label for="precioMin" class="form-label">
+                        Precio mínimo
+                    </label>
+
+                    <input type="number" id="precioMin"
+                        class="form-control mb-2"
+                        placeholder="Precio mínimo">
+
+                    <label for="precioMax" class="form-label">
+                        Precio máximo
+                    </label>
+
+                    <input type="number" id="precioMax"
+                        class="form-control"
+                        placeholder="Precio máximo">
+
+                </div>
+                <div class="mb-4">
+
+                    <h5>Estrellas</h5>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="cinco">
+                        <label class="form-check-label" for="cinco">
+                            5 estrellas
+                        </label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="cuatro">
+                        <label class="form-check-label" for="cuatro">
+                            4 estrellas
+                        </label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="tres">
+                        <label class="form-check-label" for="tres">
+                            3 estrellas
+                        </label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="dos">
+                        <label class="form-check-label" for="dos">
+                            2 estrellas
+                        </label>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-primary">
+                    Aplicar filtros
+                </button>
+            </aside>
+        <section class="col-md-9">
+<!-- hotel 1-->
+            <article class="card mb-4">
+                <div class="row g-0">
+                   <div class="col-md-4">
+                        <img src="../img/hotel1.jpg"
+                            class="img-fluid rounded-start"
+                            alt="Hotel 1">
+                    </div>
+                    <div class="col-md-8">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Hesperia Fira</h3>
+                            <p>★★★★★</p>
+                            <p class="card-text">
+                                Disfruta de lo mejor de la ciudad con las comodidades de tener tu propio apartamento a la entrada de Barcelona en los Apartamentos Hesperia Barcelona Fira. Además de poder sentirte como en casa con tu propia cocina equipada y de estar bien conectado junto al hospital de Bellvitge, con la parada de metro de línea roja, estarás a 5 minutos en coche del centro de congresos de la Fira de Barcelona y a solo 10 minutos del aeropuerto.
+                            </p>
+                                <p><strong>Ubicación del hotel:</strong> Mare de Deu de Bellvitge 3, L'Hospitalet de Llobregat, 08907</p>
+                                <p><strong>105 € / noche</strong></p>
+                                <a href="https://es.hoteles.com/checkout/session/eaf1052a-efbd-49ed-adc3-e9148a5c75a7?tripId=b28a5236-daa4-4ee1-99cc-58153044cc7e&productLine=LODGING&searchId=e6ce4640-3677-42f7-ae69-13c8a47c0065" class="btn btn-primary">
+                                    Ver alojamiento
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+<!--hotel 2-->
+                <article class="card mb-4">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="../img/hotel2.jpg"
+                                class="img-fluid rounded-start"
+                                alt="Hotel 2">
+                        </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h3 class="card-title">Hampton By Hilton Barcelona Fira Gran Via</h3>
+                            <p>★★★</p>
+
+                            <p class="card-text">
+                                Es un alojamiento de 3 estrellas que se encuentra en L'Hospitalet de Llobregat, a 3,3 km de Palau Sant Jordi, y que dispone de bar. Hay wifi gratis y se ofrece parking privado por un suplemento. Este alojamiento libre de humo está a 3,3 km de Fuente Mágica de Montjuïc.
+                            </p>
+                            <p><strong>Ubicación del hotel:</strong> Plaza de Europa 33, 08908 L'Hospitalet de Llobregat, España</p>
+                            <p><strong>210 € / noche</strong></p>
+                            <a href="#" class="btn btn-primary">
+                                Ver alojamiento
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+<!-- HOTEL 3 -->
+            <article class="card mb-4">
+
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="../img/hotel3.jpg"
+                            class="img-fluid rounded-start"
+                            alt="Hotel 3">
+                    </div>
+
+                    <div class="col-md-8">
+                        <div class="card-body">
+
+                            <h3 class="card-title">Aparthotel Aura Park Fira Barcelona</h3>
+                            <p>★★★</p>
+
+                            <p class="card-text">
+                                Apartotel con piscina al aire libre y fácil acceso al centro de convenciones, cerca de Fira Barcelona.
+                            </p>
+
+                            <p><strong>Ubicación del hotel:</strong> Avda. Fabregada 54-56, Corner Avda. Del Carrilet, L'Hospitalet de Llobregat, 08901</p>
+                            <p><strong>225 € / noche</strong></p>
+
+                            <a href="https://es.hoteles.com/checkout/session/4b8f467a-a16f-4775-8660-397d81998fa7?tripId=75d061fa-b081-471c-9815-88dae6cead79&productLine=LODGING&searchId=c4660527-8bf8-47b9-8881-242aecb5d079" class="btn btn-primary">
+                                Ver alojamiento
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+<!-- HOTEL 4 -->
+            <article class="card mb-4">
+
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="../img/hotel4.jpg"
+                            class="img-fluid rounded-start"
+                            alt="Hotel 4">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h3 class="card-title">Alexandre Fira Congress</h3>
+                            <p>★★★★</p>
+                            <p class="card-text">
+                                Descripción del alojamiento y sus instalaciones.
+                            </p>
+                            <p><strong>Ubicación del hotel:</strong> Calle de José Agustín Goytisolo, 9-11, 08908 L'Hospitalet de Llobregat, España</p>
+                            <p><strong>Precio 112 € / noche</strong></p>
+                            <a href="https://www.booking.com/hotel/es/fira-congress.es.html?aid=2420731&label=metabing-link-propertypromotionadES-hotel-7393594_dev-desktop_los-1_bw-47_dow-6_defdate-1_lang-ES_curr-EUR&sid=65ea5204fa8f4cb8e74abf17cb55bc2e&all_sr_blocks=0_0_1_1_0&checkin=2027-01-31&checkout=2027-02-01&dest_id=-385443&dest_type=city&dist=0&group_adults=1&group_children=0&hapos=3&highlighted_blocks=0_0_1_1_0&hpos=3&matching_block_id=0_0_1_1_0&no_rooms=1&req_adults=1&req_children=0&room1=A&sb_price_type=total&sr_order=popularity&sr_pri_blocks=0_0_1_1_0__11197&srepoch=1797336937&srpvid=78fb388a02715e4e7647edfe592d4bb8&type=total&ucfs=1&" class="btn btn-primary">
+                                Ver alojamiento
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+<!-- HOTEL 5 -->
+            <article class="card mb-4">
+
+                <div class="row g-0">
+
+                    <div class="col-md-4">
+                        <img src="../img/eurohotel.jpg"
+                            class="img-fluid rounded-start"
+                            alt="Hotel 5">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h3 class="card-title">Eurohotel Barcelona Granvia Fira</h3>
+                            <p>★★★★</p>
+                            <p class="card-text">
+                                Este hotel elegante ofrece wifi gratuita en todas las zonas y se halla a 6 km del puerto y a 10 km del aeropuerto de Barcelona. La estación de metro Fira, que ofrece un servicio de enlace con el centro de Barcelona y el aeropuerto de Barcelona, queda a 15 minutos a pie.
+                            </p>
+                            <p><strong>Ubicación del hotel:</strong> Ciencias 98-100, 08908 L'Hospitalet de Llobregat, España</p>
+                            <p><strong>Precio 175 € / noche</strong></p>
+                            <a href="https://www.booking.com/hotel/es/solvasabarcelona.es.html?aid=2420731&label=metabing-link-propertypromotionadES-hotel-7393594_dev-desktop_los-1_bw-47_dow-6_defdate-1_lang-ES_curr-EUR&sid=65ea5204fa8f4cb8e74abf17cb55bc2e&all_sr_blocks=9138405_88191046_2_2_0_300193&checkin=2027-01-31&checkout=2027-02-01&dest_id=-385443&dest_type=city&dist=0&group_adults=1&group_children=0&hapos=5&highlighted_blocks=9138405_88191046_2_2_0_300193&hpos=5&matching_block_id=9138405_88191046_2_2_0_300193&no_rooms=1&req_adults=1&req_children=0&room1=A&sb_price_type=total&sr_order=popularity&sr_pri_blocks=9138405_88191046_2_2_0_300193_17458&srepoch=1797336953&srpvid=78fb388a02715e4e7647edfe592d4bb8&type=total&ucfs=1&" class="btn btn-primary">
+                                Ver alojamiento
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+        </div>
+    </main>
+  <footer class="container-fluid text-center py-4">
+
+        <p>Festival - Alojamientos</p>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
