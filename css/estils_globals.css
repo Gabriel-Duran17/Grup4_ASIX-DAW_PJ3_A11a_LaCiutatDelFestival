@@ -9,6 +9,7 @@ body {
     background-color: #ececec;
     margin-bottom: 25px;
 }
+
 h1 {
     text-align: center;
     font-size: 50px;
@@ -132,7 +133,6 @@ h1 {
 
 /*HOTELES */
 
-
 /*carusel */
 .hotel-carousel {
     width: 50%;
@@ -220,7 +220,6 @@ h1 {
 }
 
 
-
 /* Transoporte Styles */
 .transport50 {
     display: flex;
@@ -253,6 +252,7 @@ iframe {
     margin-top: 20px;
 
 }
+
 ul {
     text-indent: 1em;
 }
@@ -271,39 +271,226 @@ ul {
     font-size: 70px;
 }
 
-/* ADAPTACIÓN A MÓVILES */
+
+
+/* =====================================
+   ADAPTACIÓN GENERAL PARA MÓVILES
+   ===================================== */
+
 @media (max-width: 767px) {
 
-    .hotel-carousel {
-        width: 90%;
+    * {
+        box-sizing: border-box;
     }
 
-    .hotel-carousel img {
-        height: 200px;
-        object-fit: cover;
+    body {
+        width: 100%;
+        overflow-x: hidden;
+        font-size: 15px;
     }
 
-    .filtros {
-        position: static;
-        margin-bottom: 25px;
+    h1 {
+        font-size: 28px;
+        margin: 20px 10px;
     }
 
-    .filtros .mb-4 {
-        display: inline-block;
-        vertical-align: top;
-        margin-right: 15px;
+    h2 {
+        font-size: 22px;
     }
 
-    .filtros .btn {
-        display: block;
+    p {
+        font-size: 15px;
     }
 
-    .hotel-card img {
+    /* TÍTULOS */
+    .carta {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    /* PÁGINA PRINCIPAL */
+    .todos {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .qua {
+        width: 100%;
+        margin: 0;
+        padding: 15px;
+    }
+
+    .hotel-image {
+        width: 100%;
         height: 220px;
         object-fit: cover;
     }
 
-    .hotel-header h1 {
-        font-size: 32px;
+    .button {
+        width: 100%;
+        padding: 12px;
     }
+
+    /* RESTAURANTES */
+    .restaurante-grid,
+    .restaurantes {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .restaurantes {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .restaurante {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .foto img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    .informacion {
+        padding: 15px;
+    }
+
+    .informacion h2 {
+        font-size: 20px;
+    }
+
+    /* HOTELES */
+    .hotel-carousel {
+        width: 100% !important;
+        padding: 0 10px;
+    }
+
+    .hotel-carousel img {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .hotel-main {
+        margin-top: 15px;
+        padding: 10px;
+    }
+
+    .filtros {
+        position: static;
+        width: 100%;
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+
+    .filtros .mb-4 {
+        display: block;
+        margin-right: 0;
+    }
+
+    .filtros .btn {
+        width: 100%;
+    }
+
+    .hotel-card {
+        width: 100%;
+    }
+
+    .hotel-card img {
+        width: 100%;
+        height: 220px;
+        min-height: auto;
+        object-fit: cover;
+    }
+
+    .hotel-card .card-body {
+        padding: 15px;
+    }
+
+    .hotel-card .card-title {
+        font-size: 21px;
+    }
+
+    /* MONUMENTOS */
+    .monumentos {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .monumento {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .monumento.reverse {
+        flex-direction: column;
+    }
+
+    .monumento img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    .monumento .texto {
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* TRANSPORTE */
+    .transport50 {
+        flex-direction: column;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .mapa {
+        width: 100%;
+        padding: 10px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 300px;
+    }
+
+    .FotosTransport {
+        flex-direction: column;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .transport-image {
+        width: 100%;
+        height: 230px;
+        object-fit: contain;
+        margin: 10px 0;
+    }
+
+    .horario {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    /* BOTÓN VOLVER */
+    .atras {
+        position: fixed;
+        bottom: 10px;
+        right: 10px;
+        font-size: 45px;
+        padding: 8px;
+        z-index: 1000;
+    }
+
 }
