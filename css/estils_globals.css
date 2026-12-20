@@ -271,12 +271,6 @@ ul {
     font-size: 70px;
 }
 
-
-
-/* =====================================
-   ADAPTACIÓN GENERAL PARA MÓVILES
-   ===================================== */
-
 @media (max-width: 767px) {
 
     * {
